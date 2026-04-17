@@ -1,0 +1,29 @@
+main {
+  .main_wrapper {
+    &_start {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #dce5e2;
+      margin-top: 50px;
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    &_btn {
+      width: 170px;
+      height: 50px;
+      background-color: #dce5e2;
+      border-radius: 30px;
+      margin-top: 20px;
+    }
+
+    &_info {
+      margin-top: 70px;
+    }
+
+    &_txt {
+      margin-top: 20px;
+    }
+  }
+}

@@ -1,0 +1,74 @@
+article {
+    .article_wrapper {
+        &_start {
+            margin-top: 30px;
+            margin-left: 500px;
+        }
+
+        &_title {
+            margin-left: 60px;
+        }
+
+        &_afisha {
+            margin-top: 60px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        &_noutbuk {
+            box-shadow: 0px 10px 10px 0px silver;
+            width: 639px;
+            height: 472px;
+            
+            &_img{
+                margin-left: 40px;
+            }
+        }
+
+        &_watch {
+            display: flex;
+            box-shadow: 0px 10px 10px 0px silver;
+            width: 639px;
+            height: 270px;
+            margin-top: 40px;
+
+            &_img {
+                margin-left: 30px;
+            }
+            &_txt{
+                margin-left: 30px;
+            }
+        }
+
+        &_phone{
+            box-shadow: 0px 10px 10px 0px silver;
+            width: 312px;
+            height: 792px;
+
+            &_img {
+                margin-top: 120px;
+                margin-left: 16px;
+            }
+            &_txt{
+                margin-top: 45px;
+                text-align: center;
+            }
+            &_title{
+                text-align: center;
+            }
+        }
+        &_planshet{
+            box-shadow: 0px 10px 10px 0px silver;
+            width: 312px;
+            height: 792px;
+
+            &_txt{
+                text-align: center;
+                margin-top: 180px;
+            }
+            &_title{
+                text-align: center;
+            }
+        }
+    }
+}

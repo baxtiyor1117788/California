@@ -1,0 +1,38 @@
+.ideas{
+    .ideas_wrapper{
+        margin-top: 50px;
+        &_title{
+            text-align: center;
+        }
+         &_txt{
+            margin-top: 10px;
+            text-align: center;
+        }
+        &_card{
+            margin-top: 60px;
+            display: flex;
+            justify-content: space-around;
+            &_img{
+                width: 620px;
+                height: 420px;
+            }
+            &_txt{
+                margin-top: 20+px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+            &_txts{
+                margin-top: 70px;
+            }
+
+        }
+        &_last{
+            
+            &_txt{
+                text-align: center;
+                margin-top: 30px;
+            }
+        }
+    }
+}

@@ -1,0 +1,117 @@
+.look{
+    .look_wrapper{
+        &_menu{
+            margin-top: 50px;
+
+            &_title{
+                text-align: center;
+            }
+            &_search{
+                width: 650px;
+                height: 60px;
+                border-radius: 30px;
+                border: 1px solid $black;
+                margin-top: 30px;
+                margin-left: 400px;
+                background-color: $gray;
+            }
+            &_objeckt{
+                display: flex;
+                margin-top: 20px;
+                margin-left: 450px;
+                gap: 15px;
+
+                &_2{
+                display: flex;
+                margin-top: 20px;
+                margin-left: 500px;
+                gap: 15px;
+
+                }
+            }
+
+            &_1{
+                width: 90px;
+                height: 42px;
+                border-radius: 30px;
+                border: 1px solid $border;
+            }
+            &_2{
+                width: 98px;
+                height: 42px;
+                border-radius: 30px;
+                border: 1px solid $border;
+            }
+            &_3{
+                width: 68px;
+                height: 42px;
+                border-radius: 30px;
+                border: 1px solid $border;
+            }
+            &_4{
+                width: 142px;
+                height: 42px;
+                border-radius: 30px;
+                border: 1px solid $border;
+            }
+            &_5{
+                width: 109px;
+                height: 42px;
+                border-radius: 30px;
+                border: 1px solid $border;
+            }
+            &_6{
+                width: 118px;
+                height: 42px;
+                border-radius: 30px;
+                border: 1px solid $border;
+            }
+            &_7{
+                width: 109px;
+                height: 42px;
+                border-radius: 30px;
+                border: 1px solid $border;
+            }
+           &_8{
+                width: 91px;
+                height: 42px;
+                border-radius: 30px;
+                border: 1px solid $border;
+            }
+        &_9{
+                width: 89px;
+                height: 42px;
+                border-radius: 30px;
+                border: 1px solid $border;
+            }
+            
+        }
+        // menu
+        &_afisha{
+            width: 935px;
+            height: 450px;
+            background-color: $green;
+            margin-left: 200px;
+            margin-top: 30px;
+
+            &_title{
+                text-align: center;
+                padding-top: 70px;
+                
+            }
+            &_txt{
+                text-align: center;
+            }
+            &_img{
+                margin-top: 30px;
+                margin-left: 340px;
+            }
+            &_button{
+                width: 285px;
+                height: 50px;
+                background-color: $green;
+            }
+
+        }
+    }
+}

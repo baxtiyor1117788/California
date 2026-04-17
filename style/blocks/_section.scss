@@ -1,0 +1,51 @@
+section{
+    .section_wrapper{
+        margin-top: 60px;
+        &_title{
+            text-align: center;
+        }
+        &_txt{
+            text-align: center;
+        }
+        &_card{
+            display: flex;
+            justify-content: space-between;
+            margin-top: 20px;
+            &_1{
+                &_img{
+                    width: 303px;
+                    height: 270px;
+                }
+                &_txt{
+                    margin-top: 5px;
+                    color: #4B4B4B;
+
+                    &_2{
+                        margin-top: 20px;
+                    }
+
+                }
+
+            }
+
+            &_2{
+                &_img{
+                    width: 303px;
+                    height: 270px;
+                }  
+            }
+            &_3{
+                &_img{
+                    width: 303px;
+                    height: 270px;
+                }  
+            }
+            &_4{
+                &_img{
+                    width: 303px;
+                    height: 270px;
+                }  
+            }
+        }
+    }
+}
